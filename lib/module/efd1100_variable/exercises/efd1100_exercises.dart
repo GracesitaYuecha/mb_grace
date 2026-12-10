@@ -79,6 +79,8 @@ class Efd1100Exercises {
     double? price;
 
     // TULIS KODE DI SINI:
+    String hilang = text.replaceAll(RegExp(r'[^\d.]'), '');
+    price = double.tryParse(hilang) ?? 0.0;
 
     return price; // ← JANGAN UBAH BARIS INI!
   }
@@ -96,6 +98,8 @@ class Efd1100Exercises {
   static bool? exercise4Solution(int input) {
     bool? output;
 
+    output = input % 2 != 0;
+
     return output; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -110,6 +114,8 @@ class Efd1100Exercises {
 
   static double? exercise5Solution(String text) {
     double? total;
+
+    total = double.tryParse(text) ?? 0.0;
 
     return total; // ← JANGAN UBAH BARIS INI!
   }
@@ -127,6 +133,7 @@ class Efd1100Exercises {
     int? age;
 
     // HINT: Gunakan int.tryParse("39ads") ?? 0 agar aman saat parse gagal
+    age = int.tryParse("39ads") ?? 0;
 
     return age != null; // ← JANGAN UBAH BARIS INI!
   }
@@ -145,6 +152,7 @@ class Efd1100Exercises {
     // TULIS KODE DI SINI:
     // Uncomment kode dibawah, dan perbaiki agar tidak error
     // HINT: Konversi int ke String dengan .toString()
+    value = price.toString();
 
     return price == 0; // ← JANGAN UBAH BARIS INI!
   }
@@ -168,6 +176,9 @@ class Efd1100Exercises {
     String? name;
 
     // TULIS KODE DI SINI:
+    int startIndex = text.indexOf("'") + 1;
+    int endIndex = text.lastIndexOf("'");
+    name = text.substring(startIndex, endIndex);
 
     return name; // ← JANGAN UBAH BARIS INI!
   }
@@ -211,6 +222,9 @@ class Efd1100Exercises {
     int maxValue = 0;
 
     // TULIS KODE DI SINI:
+    numbers.sort();
+    minValue = numbers.first;
+    maxValue = numbers.last;
 
     return minValue == 23 && maxValue == 109; // ← JANGAN UBAH BARIS INI!
   }
@@ -225,6 +239,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input + 5;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -240,6 +255,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input - 5;
 
     return output == 5; // ← JANGAN UBAH BARIS INI!
   }
@@ -256,6 +272,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input1 + input2;
 
     return output == 30; // ← JANGAN UBAH BARIS INI!
   }
@@ -272,6 +289,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input2 - input1;
 
     return output == 10; // ← JANGAN UBAH BARIS INI!
   }
@@ -288,6 +306,7 @@ class Efd1100Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = input2 / input1;
 
     return output == 2.0; // ← JANGAN UBAH BARIS INI!
   }
@@ -304,6 +323,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input1 * input2;
 
     return output == 200; // ← JANGAN UBAH BARIS INI!
   }
@@ -320,6 +340,7 @@ class Efd1100Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = input2 % input1;
 
     return output == 0; // ← JANGAN UBAH BARIS INI!
   }
@@ -339,6 +360,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Tambahkan " World!" ke akhir input
+    output = input + " World!";
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -356,6 +378,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Split string dengan spasi dan ambil index 0
+    output = input.split(" ")[0];
 
     return output == "Hello"; // ← JANGAN UBAH BARIS INI!
   }
@@ -373,6 +396,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Split string dengan spasi dan ambil index 1
+    output = input.split(" ")[1];
 
     return output == "World!"; // ← JANGAN UBAH BARIS INI!
   }
@@ -390,6 +414,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Bilangan genap jika input % 2 == 0
+    output = input % 2 == 0;
 
     return output == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -407,6 +432,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Bilangan ganjil jika input % 2 != 0
+    output = input % 2 != 0;
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -424,6 +450,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Cek panjang string > 3
+    output = input.length > 3;
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -441,6 +468,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Cek panjang string == 3
+    output = input.length == 3;
 
     return output == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -458,6 +486,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Cek apakah dimulai dengan huruf 'D'
+    output = input.startsWith("D");
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -475,6 +504,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Cek apakah diakhiri dengan huruf 't'
+    output = input.endsWith("t");
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -492,6 +522,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Konversi ke String lalu cek panjangnya == 5
+    output = input.toString().length == 5;
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -509,6 +540,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Konversi ke String lalu cek panjangnya == 4
+    output = input.toString().length == 4;
 
     return output == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -526,6 +558,8 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Pisahkan bagian desimal dan cek jumlah digit == 2
+    String decimal = input.toString().split('.')[1];
+    output = decimal.length == 2;
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -543,6 +577,8 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Pisahkan bagian desimal dan cek jumlah digit == 3
+    String decimal = input.toString().split('.')[1];
+    output = decimal.length == 3;
 
     return output == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -560,6 +596,8 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Bandingkan input dengan versi terbalik: input.split('').reversed.join('')
+    String reverse = input.split('').reversed.join('');
+    output = input == reverse;
 
     return output == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -578,6 +616,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Ubah ke huruf kecil dan ganti spasi dengan underscore
+    output = input.toLowerCase().replaceAll(' ', '_');
 
     return output == "dart_is_awesome"; // ← JANGAN UBAH BARIS INI!
   }
@@ -595,6 +634,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Cek apakah int.tryParse(input) menghasilkan nilai bukan null
+    output = int.tryParse(input) != null;
 
     return output == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -613,6 +653,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Ambil 50 karakter pertama dengan substring(0, 50)
+    output = input.substring(0, 50);
 
     return output?.length == 50; // ← JANGAN UBAH BARIS INI!
   }
@@ -629,6 +670,7 @@ class Efd1100Exercises {
 
     // TULIS KODE DI SINI:
     // HINT: Gunakan input.contains("Dart") untuk mengecek keberadaan kata "Dart"
+    output = input.contains("Dart");
 
     return output; // ← JANGAN UBAH BARIS INI!
   }

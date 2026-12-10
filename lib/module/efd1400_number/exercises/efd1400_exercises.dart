@@ -33,7 +33,6 @@ class Efd1400Exercises {
 
     // TULIS KODE DI SINI:
     number = int.tryParse(input) ?? 0;
-
     return number; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -68,6 +67,7 @@ class Efd1400Exercises {
     double? number;
 
     // TULIS KODE DI SINI:
+    number = input;
 
     return number; // ← JANGAN UBAH BARIS INI!
   }
@@ -85,6 +85,7 @@ class Efd1400Exercises {
     double? number;
 
     // TULIS KODE DI SINI:
+    number = double.tryParse(input) ?? 0.0;
 
     return number; // ← JANGAN UBAH BARIS INI!
   }
@@ -103,6 +104,7 @@ class Efd1400Exercises {
     double price = 100;
 
     // TULIS KODE DI SINI:
+    total = qty * price;
 
     return total; // ← JANGAN UBAH BARIS INI!
   }
@@ -119,6 +121,7 @@ class Efd1400Exercises {
     double? total;
 
     // TULIS KODE DI SINI:
+    total = 23 / 2;
 
     return total; // ← JANGAN UBAH BARIS INI!
   }
@@ -135,6 +138,7 @@ class Efd1400Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = price.toStringAsFixed(2);
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -156,6 +160,7 @@ class Efd1400Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = id.toString().padLeft(8, "0");
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -176,6 +181,11 @@ class Efd1400Exercises {
     String? formattedInput;
 
     // TULIS KODE DI SINI:
+    String formatted = input.toString().replaceAllMapped(
+          RegExp(r'(\d)(?=(\d{3})+(?!\d))'),
+          (Match m) => '${m[1]}.',
+        );
+    formattedInput = 'Rp$formatted';
 
     return formattedInput; // ← JANGAN UBAH BARIS INI!
   }
@@ -196,6 +206,11 @@ class Efd1400Exercises {
     String? formattedInput;
 
     // TULIS KODE DI SINI:
+    String formatted = input.toString().replaceAllMapped(
+          RegExp(r'(\d)(?=(\d{3})+(?!\d))'),
+          (Match m) => '${m[1]},',
+        );
+    formattedInput = '\$$formatted';
 
     return formattedInput; // ← JANGAN UBAH BARIS INI!
   }
@@ -216,6 +231,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = number.ceilToDouble();
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -236,6 +252,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = number.floorToDouble();
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -252,6 +269,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input % 2 == 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -268,6 +286,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = double.parse(input.toStringAsFixed(2));
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -284,6 +303,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input % 3 == 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -300,6 +320,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input % 6 == 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -321,6 +342,9 @@ class Efd1400Exercises {
     int? d;
 
     // TULIS KODE DI SINI:
+    int temp = a;
+    c = b;
+    d = temp;
 
     if (c == null || d == null) return null;
     return {"c": c, "d": d}; // ← JANGAN UBAH BARIS INI!
@@ -340,6 +364,17 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    if (input <= 1) {
+      output = false;
+    } else {
+      output = true;
+      for (int i = 2; i < input; i++) {
+        if (input % i == 0) {
+          output = false;
+          break;
+        }
+      }
+    }
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -356,6 +391,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = double.parse(input.toStringAsFixed(1));
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -372,6 +408,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input % 9 == 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -388,6 +425,7 @@ class Efd1400Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = int.parse(input);
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -404,6 +442,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = double.parse(input);
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -420,6 +459,7 @@ class Efd1400Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = input.toString();
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -436,6 +476,7 @@ class Efd1400Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = input.toString();
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -452,6 +493,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = int.tryParse(input) != null;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -468,6 +510,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = double.tryParse(input) != null;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -484,6 +527,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = int.tryParse(input) == null;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -500,6 +544,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = double.tryParse(input) == null;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -516,6 +561,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input < 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -532,6 +578,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input < 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -548,6 +595,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input > 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -564,6 +612,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = input > 0;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -584,6 +633,7 @@ class Efd1400Exercises {
     double? output;
 
     // TULIS KODE DI SINI:
+    output = double.parse(input.replaceAll(',', '.'));
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -604,6 +654,7 @@ class Efd1400Exercises {
     int? output;
 
     // TULIS KODE DI SINI:
+    output = int.parse(input.replaceAll(',', ''));
 
     return output; // ← JANGAN UBAH BARIS INI!
   }
@@ -620,6 +671,7 @@ class Efd1400Exercises {
     bool? output;
 
     // TULIS KODE DI SINI:
+    output = double.tryParse(input) != null;
 
     return output; // ← JANGAN UBAH BARIS INI!
   }

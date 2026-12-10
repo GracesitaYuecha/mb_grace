@@ -58,6 +58,7 @@ class Efd1200Exercises {
     String? datef;
 
     // TULIS KODE DI SINI:
+    datef = DateFormat("yyyy-MM-dd kk:mm").format(date);
 
     return datef; // ← JANGAN UBAH BARIS INI!
   }
@@ -78,6 +79,7 @@ class Efd1200Exercises {
     int? day;
 
     // TULIS KODE DI SINI:
+    day = date.day;
 
     return day; // ← JANGAN UBAH BARIS INI!
   }
@@ -98,6 +100,7 @@ class Efd1200Exercises {
     int? month;
 
     // TULIS KODE DI SINI:
+    month = date.month;
 
     return month; // ← JANGAN UBAH BARIS INI!
   }
@@ -118,6 +121,7 @@ class Efd1200Exercises {
     int? year;
 
     // TULIS KODE DI SINI:
+    year = date.year;
 
     return year; // ← JANGAN UBAH BARIS INI!
   }
@@ -138,6 +142,7 @@ class Efd1200Exercises {
     String? time;
 
     // TULIS KODE DI SINI:
+    time = DateFormat("kk:mm").format(date);
 
     return time; // ← JANGAN UBAH BARIS INI!
   }
@@ -154,6 +159,7 @@ class Efd1200Exercises {
     String? datef;
 
     // TULIS KODE DI SINI:
+    datef = DateFormat("yyyy-MM-dd").format(date);
 
     return datef; // ← JANGAN UBAH BARIS INI!
   }
@@ -174,6 +180,7 @@ class Efd1200Exercises {
     String? time;
 
     // TULIS KODE DI SINI:
+    time = DateFormat("kk:mm:ss").format(date);
 
     return time; // ← JANGAN UBAH BARIS INI!
   }
@@ -194,6 +201,7 @@ class Efd1200Exercises {
     int? diff;
 
     // TULIS KODE DI SINI:
+    diff = endAt.difference(startAt).inDays;
 
     return diff; // ← JANGAN UBAH BARIS INI!
   }
@@ -214,6 +222,7 @@ class Efd1200Exercises {
     String? datef;
 
     // TULIS KODE DI SINI:
+    datef = DateFormat("EEEE, d MMM y").format(date);
 
     return datef; // ← JANGAN UBAH BARIS INI!
   }
@@ -234,6 +243,7 @@ class Efd1200Exercises {
     DateTime? newDate;
 
     // TULIS KODE DI SINI:
+    newDate = date.add(Duration(days: days));
 
     return newDate; // ← JANGAN UBAH BARIS INI!
   }
@@ -254,6 +264,7 @@ class Efd1200Exercises {
     DateTime? newDate;
 
     // TULIS KODE DI SINI:
+    newDate = date.subtract(Duration(days: days));
 
     return newDate; // ← JANGAN UBAH BARIS INI!
   }
@@ -274,6 +285,7 @@ class Efd1200Exercises {
     DateTime? date;
 
     // TULIS KODE DI SINI:
+    date = DateTime.parse(dateStr);
 
     return date; // ← JANGAN UBAH BARIS INI!
   }
@@ -294,6 +306,7 @@ class Efd1200Exercises {
     String? weekday;
 
     // TULIS KODE DI SINI:
+    weekday = DateFormat("EEEE").format(date);
 
     return weekday; // ← JANGAN UBAH BARIS INI!
   }
@@ -314,6 +327,7 @@ class Efd1200Exercises {
     String? month;
 
     // TULIS KODE DI SINI:
+    month = DateFormat("MMMM").format(date);
 
     return month; // ← JANGAN UBAH BARIS INI!
   }
@@ -334,6 +348,7 @@ class Efd1200Exercises {
     String? datef;
 
     // TULIS KODE DI SINI:
+    datef = DateFormat("dd/MM/yyyy").format(date);
 
     return datef; // ← JANGAN UBAH BARIS INI!
   }
@@ -354,6 +369,7 @@ class Efd1200Exercises {
     int? hour;
 
     // TULIS KODE DI SINI:
+    hour = date.hour;
 
     return hour; // ← JANGAN UBAH BARIS INI!
   }
@@ -374,6 +390,7 @@ class Efd1200Exercises {
     int? minute;
 
     // TULIS KODE DI SINI:
+    minute = date.minute;
 
     return minute; // ← JANGAN UBAH BARIS INI!
   }
@@ -394,6 +411,7 @@ class Efd1200Exercises {
     int? second;
 
     // TULIS KODE DI SINI:
+    second = date.second;
 
     return second; // ← JANGAN UBAH BARIS INI!
   }
@@ -410,6 +428,10 @@ class Efd1200Exercises {
     bool? isToday;
 
     // TULIS KODE DI SINI:
+    DateTime sekarang = DateTime.now();
+    isToday = (date.year == sekarang.year &&
+        date.month == sekarang.month &&
+        date.day == sekarang.day);
 
     return isToday; // ← JANGAN UBAH BARIS INI!
   }
@@ -426,6 +448,7 @@ class Efd1200Exercises {
     bool? isPast;
 
     // TULIS KODE DI SINI:
+    isPast = date.isBefore(DateTime.now());
 
     return isPast; // ← JANGAN UBAH BARIS INI!
   }
@@ -442,6 +465,7 @@ class Efd1200Exercises {
     bool? isFuture;
 
     // TULIS KODE DI SINI:
+    isFuture = date.isAfter(DateTime.now());
 
     return isFuture; // ← JANGAN UBAH BARIS INI!
   }
@@ -458,6 +482,7 @@ class Efd1200Exercises {
     int? diff;
 
     // TULIS KODE DI SINI:
+    diff = endAt.difference(startAt).inHours;
 
     return diff; // ← JANGAN UBAH BARIS INI!
   }
@@ -474,6 +499,7 @@ class Efd1200Exercises {
     int? diff;
 
     // TULIS KODE DI SINI:
+    diff = endAt.difference(startAt).inMinutes;
 
     return diff; // ← JANGAN UBAH BARIS INI!
   }
@@ -494,6 +520,7 @@ class Efd1200Exercises {
     String? datef;
 
     // TULIS KODE DI SINI:
+    datef = DateFormat("MMM d, yyyy").format(date);
 
     return datef; // ← JANGAN UBAH BARIS INI!
   }
@@ -510,6 +537,7 @@ class Efd1200Exercises {
     DateTime? newDate;
 
     // TULIS KODE DI SINI:
+    newDate = date.add(Duration(hours: hours));
 
     return newDate; // ← JANGAN UBAH BARIS INI!
   }
@@ -526,6 +554,7 @@ class Efd1200Exercises {
     DateTime? newDate;
 
     // TULIS KODE DI SINI:
+    newDate = date.subtract(Duration(hours: hours));
 
     return newDate; // ← JANGAN UBAH BARIS INI!
   }
@@ -542,6 +571,7 @@ class Efd1200Exercises {
     int? millis;
 
     // TULIS KODE DI SINI:
+    millis = date.millisecondsSinceEpoch;
 
     return millis; // ← JANGAN UBAH BARIS INI!
   }
@@ -558,6 +588,7 @@ class Efd1200Exercises {
     DateTime? date;
 
     // TULIS KODE DI SINI:
+    date = DateTime.fromMillisecondsSinceEpoch(milliseconds);
 
     return date; // ← JANGAN UBAH BARIS INI!
   }
@@ -574,6 +605,7 @@ class Efd1200Exercises {
     int? weekday;
 
     // TULIS KODE DI SINI:
+    weekday = date.weekday;
 
     return weekday; // ← JANGAN UBAH BARIS INI!
   }
@@ -590,6 +622,9 @@ class Efd1200Exercises {
     bool? isSameDay;
 
     // TULIS KODE DI SINI:
+    isSameDay = (date1.year == date2.year &&
+        date1.month == date2.month &&
+        date1.day == date2.day);
 
     return isSameDay; // ← JANGAN UBAH BARIS INI!
   }
@@ -610,6 +645,7 @@ class Efd1200Exercises {
     DateTime? firstDay;
 
     // TULIS KODE DI SINI:
+    firstDay = DateTime(date.year, date.month, 1);
 
     return firstDay; // ← JANGAN UBAH BARIS INI!
   }
@@ -630,6 +666,7 @@ class Efd1200Exercises {
     DateTime? lastDay;
 
     // TULIS KODE DI SINI:
+    lastDay = DateTime(date.year, date.month + 1, 0);
 
     return lastDay; // ← JANGAN UBAH BARIS INI!
   }
@@ -646,6 +683,8 @@ class Efd1200Exercises {
     String? relative;
 
     // TULIS KODE DI SINI:
+    Duration diff = DateTime.now().difference(date);
+    relative = "${diff.inDays} days ago";
 
     return relative; // ← JANGAN UBAH BARIS INI!
   }
@@ -665,6 +704,7 @@ class Efd1200Exercises {
     bool? isLeap;
 
     // TULIS KODE DI SINI:
+    isLeap = (year%4 == 0) && (year%100 != 0 || year%400 == 0);
 
     return isLeap; // ← JANGAN UBAH BARIS INI!
   }

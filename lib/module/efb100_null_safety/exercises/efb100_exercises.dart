@@ -33,6 +33,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    String? name;
+    output = name?.toUpperCase() ?? "null";
 
     // Convert null (dari toUpperCase) menjadi string "null"
 
@@ -52,7 +54,7 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan operator ?? untuk set default value, format: variable ?? defaultValue
     // output = output ?? "1"; // Assign ke output dengan operator ??
-    output = "1"; // Solusi sederhana
+    output = output ?? "1"; // Solusi sederhana
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "1"
   }
@@ -89,6 +91,8 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Buat string "abc", lalu hitung panjangnya dengan .length dan convert ke String
     // String text = "abc"; output = text.length.toString();
+    String text = "abc";
+    output = text.length.toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "3"
   }
@@ -106,6 +110,8 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: List<int> numbers; tidak diisi, lalu access index 0 dengan ?. dan convert ke String atau return "null"
     // List<int>? numbers; output = numbers?[0].toString(); atau output = "null";
+    List<int>? numbers;
+    output = numbers?.first.toString() ?? "null";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "null"
   }
@@ -123,6 +129,7 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan operator ?? untuk set default value "10"
     // output = output ?? "10";
+    output = output ?? "10";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "10"
   }
@@ -140,6 +147,7 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gabungkan string "Hello" dengan "World!" dengan operator +
     // output = "Hello " + "World!";
+    output = "Hello " + "World!";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "Hello World!"
   }
@@ -158,6 +166,7 @@ class Efb100Exercises {
     // HINT: Gunakan .toLowerCase() pada string "DONY" atau variabel dengan null safety
     // String name = "DONY"; output = name.toLowerCase();
     // atau: output = "DONY".toLowerCase();
+    output = "DONY".toLowerCase();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "dony"
   }
@@ -175,6 +184,8 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Buat list [1,2,3,4], hitung .length dan convert ke String
     // List<int> list = [1,2,3,4]; output = list.length.toString();
+    List<int> list = [1, 2, 3, 4];
+    output = list.length.toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "4"
   }
@@ -192,6 +203,8 @@ class Efb100Exercises {
     // TULIS KODE DI SINI:
     // HINT: Buat map dengan key "score" value 90, akses dengan ["score"] dan convert ke String
     // Map<String, int> map = {"score": 90}; output = map["score"].toString();
+    Map<String, int> map = {"score": 90};
+    output = map["score"].toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "90"
   }
@@ -207,6 +220,9 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    String? firstName = "John";
+    String? lastName = "Doe";
+    output = "Hello $firstName $lastName!";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "Hello John Doe!"
   }
@@ -222,6 +238,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    Map<String, Map<String, String>>? data;
+    output = data?["user"]?["name"] ?? "null";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "null"
   }
@@ -237,6 +255,9 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    int? a = 2;
+    int? b = 3;
+    output = ((a ?? 0) + (b ?? 0)).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "5"
   }
@@ -254,6 +275,7 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = "text.substring(0, 5)".toUpperCase();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "TEXT.SUBSTRING(0, 5)"
   }
@@ -269,6 +291,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    int? number;
+    output = (number ?? 10).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "10"
   }
@@ -284,6 +308,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    String? text = "";
+    output = (text?.length ?? 0).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "0"
   }
@@ -299,6 +325,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    List<int>? numbers = [4, 5, 6];
+    output = numbers?.first.toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "4"
   }
@@ -314,6 +342,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    bool? isActive;
+    output = (isActive ?? false).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "false"
   }
@@ -329,6 +359,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    String? text = "hello";
+    output = text?.toUpperCase();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "HELLO"
   }
@@ -344,6 +376,9 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    int? a = 5;
+    int? b = 5;
+    output = (a == b).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "true"
   }
@@ -359,6 +394,18 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    Map<String, int> map = {
+      "a": 1,
+      "b": 2,
+      "c": 3,
+      "d": 4,
+      "e": 5,
+      "f": 6,
+      "g": 7,
+      "h": 8,
+      "i": 9
+    };
+    output = map.keys.length.toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "9"
   }
@@ -374,6 +421,7 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    output = "";
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: ""
   }
@@ -390,6 +438,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    List<String?> names = ['John', 'Jane', null, 'Bob'];
+    output = names.map((e) => e?.toUpperCase() ?? "NoName").join("\n");
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: lines joined by \n
   }
@@ -406,6 +456,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    Map<String, int?> subjects = {"Math": 90, "Science": null, "English": 95};
+    output = subjects.entries.map((e) => "${e.key}: ${e.value}").join("\n");
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: lines joined by \n
   }
@@ -421,6 +473,9 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    int? a = 10;
+    int? b = 10;
+    output = ((a ?? 0) + (b ?? 0)).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "20"
   }
@@ -436,6 +491,9 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    String? a = "hello";
+    String? b = "hello";
+    output = (a == b).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "true"
   }
@@ -451,6 +509,10 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    Map<String, Map<String, String>>? data = {
+      "user": {"name": "John"}
+    };
+    output = (data?["user"]?["name"] == "John").toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "true"
   }
@@ -466,6 +528,8 @@ class Efb100Exercises {
     String? output;
 
     // TULIS KODE DI SINI:
+    List<int?>? numbers = [1, null, 3];
+    output = (numbers?.whereType<int>().length == 2).toString();
 
     return output; // ← JANGAN UBAH BARIS INI! Expected: "true"
   }

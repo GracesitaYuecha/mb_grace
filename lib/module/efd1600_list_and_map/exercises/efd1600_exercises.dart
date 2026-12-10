@@ -32,7 +32,11 @@ class Efd1600Exercises {
     double? total;
 
     // TULIS KODE DI SINI:
-    total = sales.reduce((a, b) => a + b);
+    double sum = 0;
+    for (double s in sales) {
+      sum += s;
+    }
+    total = sum;
     return total == 62.5; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -51,7 +55,11 @@ class Efd1600Exercises {
     // HINT: Jumlahkan semua nilai, lalu bagi dengan panjang list
     // double sum = 0.0; for (double s in sales) sum += s; average = sum / sales.length;
     // atau: average = sales.reduce((a, b) => a + b) / sales.length;
-    average = sales.reduce((a, b) => a + b) / sales.length;
+    double sum = 0;
+    for (double s in sales) {
+      sum += s;
+    }
+    average = sum / sales.length;
     return average == 12.5; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -89,6 +97,7 @@ class Efd1600Exercises {
     // HINT: Gunakan .reduce() untuk mencari nilai terendah
     // lowest = numbers.reduce((a, b) => a < b ? a : b);
     // atau: lowest = numbers[0]; for (int n in numbers) if (n < lowest!) lowest = n;
+    lowest = numbers.reduce((a, b) => a < b ? a : b);
 
     return lowest == 1; // ← JANGAN UBAH BARIS INI!
   }
@@ -108,6 +117,7 @@ class Efd1600Exercises {
     // HINT: Loop setiap angka, cek jika genap dengan % 2 == 0, lalu tambahkan
     // for (int n in numbers) { if (n % 2 == 0) even = even! + n; }
     // atau: even = numbers.where((n) => n % 2 == 0).reduce((a, b) => a + b);
+    even = numbers.where((n) => n % 2 == 0).reduce((a, b) => a + b);
 
     return even == 30; // ← JANGAN UBAH BARIS INI!
   }
@@ -127,6 +137,7 @@ class Efd1600Exercises {
     // HINT: Loop setiap angka, cek jika ganjil dengan % 2 != 0, lalu tambahkan
     // for (int n in numbers) { if (n % 2 != 0) odd = odd! + n; }
     // atau: odd = numbers.where((n) => n % 2 != 0).reduce((a, b) => a + b);
+    odd = numbers.where((n) => n % 2 != 0).reduce((a, b) => a + b);
 
     return odd == 25; // ← JANGAN UBAH BARIS INI!
   }
@@ -145,6 +156,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .reduce() untuk mencari nilai terbesar
     // largest = numbers.reduce((a, b) => a > b ? a : b);
+    largest = numbers.reduce((a, b) => a > b ? a : b);
 
     return largest == 10; // ← JANGAN UBAH BARIS INI!
   }
@@ -163,6 +175,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .reduce() untuk mencari nilai terkecil
     // smallest = numbers.reduce((a, b) => a < b ? a : b);
+    smallest = numbers.reduce((a, b) => a < b ? a : b);
 
     return smallest == 1; // ← JANGAN UBAH BARIS INI!
   }
@@ -182,6 +195,7 @@ class Efd1600Exercises {
     // HINT: Gunakan .where() untuk filter angka > 5, lalu .length
     // above = numbers.where((n) => n > 5).length;
     // atau: for (int n in numbers) if (n > 5) above++; kemudian ubah menjadi int
+    above = numbers.where((n) => n > 5).length;
 
     return above == 5; // ← JANGAN UBAH BARIS INI!
   }
@@ -200,6 +214,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .where() untuk filter angka < 5, lalu .length
     // below = numbers.where((n) => n < 5).length;
+    below = numbers.where((n) => n < 5).length;
 
     return below == 4; // ← JANGAN UBAH BARIS INI!
   }
@@ -218,6 +233,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .any() untuk cek apakah ada string yang dimulai dengan 'e'
     // result = fruits.any((f) => f.startsWith('e'));
+    result = fruits.any((f) => f.startsWith('e'));
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -236,6 +252,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .every() untuk cek apakah SEMUA angka habis dibagi 10
     // result = numbers.every((n) => n % 10 == 0);
+    result = numbers.every((n) => n % 10 == 0);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -254,6 +271,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .any() untuk cek apakah ada mobil dengan panjang nama == 5
     // result = cars.any((c) => c.length == 5);
+    result = cars.any((c) => c.length == 5);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -272,6 +290,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .contains() untuk cek apakah list mengandung nilai 40.0
     // result = temperatures.contains(40.0);
+    result = temperatures.contains(40.0);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -290,6 +309,7 @@ class Efd1600Exercises {
     // TULIS KODE DI SINI:
     // HINT: Gunakan .any() untuk cek apakah ada hewan dengan panjang nama == 5
     // result = animals.any((a) => a.length == 5);
+    result = animals.any((a) => a.length == 5);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -306,6 +326,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = names.any((n) => n.startsWith('J'));
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -322,6 +343,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = numbers.any((n) => n % 7 == 0);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -338,6 +360,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = numbers.isNotEmpty;
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -354,6 +377,8 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    List<int> lengths = words.map((w) => w.length).toList();
+    result = lengths.length != lengths.toSet().length;
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -370,6 +395,13 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = numbers.any((n) {
+      if (n <= 1) return false;
+      for (int i = 2; i <= n ~/ 2; i++) {
+        if (n % i == 0) return false;
+      }
+      return true;
+    });
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -392,6 +424,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = employeeSalaries.any((e) => e["salary"] >= 9000);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -414,6 +447,11 @@ class Efd1600Exercises {
     double? total;
 
     // TULIS KODE DI SINI:
+    double sum = 0;
+    for (var e in employeeSalaries) {
+      sum += (e["salary"] as num).toDouble();
+    }
+    total = sum;
 
     return total == 35000; // ← JANGAN UBAH BARIS INI!
   }
@@ -436,6 +474,17 @@ class Efd1600Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    String? lowestName = employeeSalaries[0]["name"] as String;
+    int minSal = employeeSalaries[0]["salary"] as int;
+    
+    for (var e in employeeSalaries) {
+      int currentSal = e["salary"] as int;
+      if (currentSal < minSal) {
+        minSal = currentSal;
+        lowestName = e["name"] as String;
+      }
+    }
+    result = lowestName;
 
     return result == "John"; // ← JANGAN UBAH BARIS INI!
   }
@@ -458,6 +507,17 @@ class Efd1600Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    String? highestName = employeeSalaries[0]["name"] as String;
+    int maxSal = employeeSalaries[0]["salary"] as int;
+    
+    for (var e in employeeSalaries) {
+      int currentSal = e["salary"] as int;
+      if (currentSal > maxSal) {
+        maxSal = currentSal;
+        highestName = e["name"] as String;
+      }
+    }
+    result = highestName;
 
     return result == "Jerry"; // ← JANGAN UBAH BARIS INI!
   }
@@ -480,6 +540,9 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    List<int> salaries =
+        employeeSalaries.map((e) => e["salary"] as int).toList();
+    result = salaries.length != salaries.toSet().length;
 
     return result == false; // ← JANGAN UBAH BARIS INI!
   }
@@ -502,6 +565,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = employeeSalaries.any((e) => e["salary"] == 6000);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -523,6 +587,8 @@ class Efd1600Exercises {
     double? totalSalary = 0;
 
     // TULIS KODE DI SINI:
+    totalSalary = employeeSalaries.fold(
+        0.0, (sum, e) => sum + (e["salary"] as num).toDouble());
 
     return totalSalary == 27000; // ← JANGAN UBAH BARIS INI!
   }
@@ -544,6 +610,9 @@ class Efd1600Exercises {
     double? highestSalary = 0;
 
     // TULIS KODE DI SINI:
+    highestSalary = employeeSalaries
+        .map((e) => (e["salary"] as num).toDouble())
+        .reduce((a, b) => a > b ? a : b);
 
     return highestSalary == 6000; // ← JANGAN UBAH BARIS INI!
   }
@@ -565,6 +634,9 @@ class Efd1600Exercises {
     double? lowestSalary = 0;
 
     // TULIS KODE DI SINI:
+    lowestSalary = employeeSalaries
+        .map((e) => (e["salary"] as num).toDouble())
+        .reduce((a, b) => a < b ? a : b);
 
     return lowestSalary == 4500; // ← JANGAN UBAH BARIS INI!
   }
@@ -584,6 +656,7 @@ class Efd1600Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = employeeSalaries.any((e) => (e["salary"] as num) > 6000);
 
     return result == true; // ← JANGAN UBAH BARIS INI!
   }
@@ -603,6 +676,8 @@ class Efd1600Exercises {
     double? average;
 
     // TULIS KODE DI SINI:
+    double sum = employeeSalaries.fold(0.0, (s, e) => s + (e["salary"] as num).toDouble());
+    average = sum / employeeSalaries.length;
 
     return average == 6000; // ← JANGAN UBAH BARIS INI!
   }
@@ -622,6 +697,17 @@ class Efd1600Exercises {
     String? name;
 
     // TULIS KODE DI SINI:
+    String? highestName = employeeSalaries[0]["name"] as String;
+    int maxSal = employeeSalaries[0]["salary"] as int;
+    
+    for (var e in employeeSalaries) {
+      int currentSal = e["salary"] as int;
+      if (currentSal > maxSal) {
+        maxSal = currentSal;
+        highestName = e["name"] as String;
+      }
+    }
+    name = highestName;
 
     return name == "Jim"; // ← JANGAN UBAH BARIS INI!
   }
@@ -641,6 +727,17 @@ class Efd1600Exercises {
     String? name;
 
     // TULIS KODE DI SINI:
+    String? lowestName = employeeSalaries[0]["name"] as String;
+    int minSal = employeeSalaries[0]["salary"] as int;
+    
+    for (var e in employeeSalaries) {
+      int currentSal = e["salary"] as int;
+      if (currentSal < minSal) {
+        minSal = currentSal;
+        lowestName = e["name"] as String;
+      }
+    }
+    name = lowestName;
 
     return name == "John"; // ← JANGAN UBAH BARIS INI!
   }
@@ -660,6 +757,7 @@ class Efd1600Exercises {
     ];
 
     // TULIS KODE DI SINI:
+    employeeSalaries.add({"name": "Jack", "salary": 8000});
 
     return employeeSalaries.length == 4 &&
         employeeSalaries[3]["name"] == "Jack" &&
@@ -683,6 +781,11 @@ class Efd1600Exercises {
     int? totalSalary;
 
     // TULIS KODE DI SINI:
+    int sum = 0;
+    for (var e in employeeSalaries) {
+      sum += e["salary"] as int;
+    }
+    totalSalary = sum;
 
     return totalSalary == 18000;
   }

@@ -50,6 +50,13 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (num > 0) {
+      result = "Positif";
+    } else if (num < 0) { 
+      result = "Negatif";
+    } else {
+      result = "Nol";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -67,7 +74,14 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
-
+    if (num1 == num2) {
+      result = "Sama";
+    } else if (num1 > num2) {
+      result = "num1 lebih besar";
+    } else {
+      result = "num2 lebih besar";
+    }
+    
     return result; // ← JANGAN UBAH BARIS INI!
   }
 
@@ -84,6 +98,17 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (score >= 90) {
+      result = "A";
+    } else if (score >= 80) {
+      result = "B";
+    } else if (score >= 70) {
+      result = "C";
+    } else if (score >= 60) {
+      result = "D";
+    } else {
+      result = "E";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -101,6 +126,15 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (score >= 90) {
+      result = "Luar Biasa";
+    } else if (score >= 75) {
+      result = "Baik";
+    } else if (score >= 60) {
+      result = "Cukup";
+    } else {
+      result = "Kurang";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -118,6 +152,15 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (score >= 85) {
+      result = "Grade A";
+    } else if (score >= 70) {
+      result = "Grade B";
+    } else if (score >= 55) {
+      result = "Grade C";
+    } else {
+      result = "Grade D";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -135,6 +178,11 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (value is int) {
+      result = "Bilangan Bulat";
+    } else {
+      result = "Bukan Bilangan Bulat";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -152,6 +200,13 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (number < 0) {
+      result = "Negatif";
+    } else if (number > 0) {
+      result = "Positif";
+    } else {
+      result = "Nol";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -169,6 +224,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = number1 > number2;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -186,6 +242,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = number1 < number2;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -203,6 +260,7 @@ class Efd1500Exercises {
     bool? isSunday;
 
     // TULIS KODE DI SINI:
+    isSunday = now.weekday == 7;
 
     return isSunday; // ← JANGAN UBAH BARIS INI!
   }
@@ -220,6 +278,7 @@ class Efd1500Exercises {
     int? age;
 
     // TULIS KODE DI SINI:
+    age = today.year - birthday.year;
 
     return age; // ← JANGAN UBAH BARIS INI!
   }
@@ -237,6 +296,7 @@ class Efd1500Exercises {
     bool? isJanuaryFirst;
 
     // TULIS KODE DI SINI:
+    isJanuaryFirst = date.month == 1 && date.day == 1;
 
     return isJanuaryFirst; // ← JANGAN UBAH BARIS INI!
   }
@@ -254,6 +314,7 @@ class Efd1500Exercises {
     bool? isSunday;
 
     // TULIS KODE DI SINI:
+    isSunday = date.weekday == 7;
 
     return isSunday; // ← JANGAN UBAH BARIS INI!
   }
@@ -271,6 +332,7 @@ class Efd1500Exercises {
     bool? isSaturday;
 
     // TULIS KODE DI SINI:
+    isSaturday = date.weekday == 6;
 
     return isSaturday; // ← JANGAN UBAH BARIS INI!
   }
@@ -288,6 +350,7 @@ class Efd1500Exercises {
     bool? isFriday;
 
     // TULIS KODE DI SINI:
+    isFriday = date.weekday == 5;
 
     return isFriday; // ← JANGAN UBAH BARIS INI!
   }
@@ -305,6 +368,7 @@ class Efd1500Exercises {
     bool? isThursday;
 
     // TULIS KODE DI SINI:
+    isThursday = date.weekday == 4;
 
     return isThursday; // ← JANGAN UBAH BARIS INI!
   }
@@ -322,6 +386,7 @@ class Efd1500Exercises {
     bool? isWednesday;
 
     // TULIS KODE DI SINI:
+    isWednesday = date.weekday == 3;
 
     return isWednesday; // ← JANGAN UBAH BARIS INI!
   }
@@ -357,6 +422,7 @@ class Efd1500Exercises {
     bool? isMonday;
 
     // TULIS KODE DI SINI:
+    isMonday = date.weekday == DateTime.monday;
 
     return isMonday; // ← JANGAN UBAH BARIS INI!
   }
@@ -392,6 +458,7 @@ class Efd1500Exercises {
     bool? allEven;
 
     // TULIS KODE DI SINI:
+    allEven = numbers.every((n) => n % 2 == 0);
 
     return allEven; // ← JANGAN UBAH BARIS INI!
   }
@@ -409,6 +476,7 @@ class Efd1500Exercises {
     bool? hasGreaterThanFive;
 
     // TULIS KODE DI SINI:
+    hasGreaterThanFive = numbers.any((n) => n > 5);
 
     return hasGreaterThanFive; // ← JANGAN UBAH BARIS INI!
   }
@@ -426,6 +494,7 @@ class Efd1500Exercises {
     bool? hasLessThanZero;
 
     // TULIS KODE DI SINI:
+    hasLessThanZero = numbers.any((n) => n < 0);
 
     return hasLessThanZero; // ← JANGAN UBAH BARIS INI!
   }
@@ -443,6 +512,9 @@ class Efd1500Exercises {
     bool? oddCountEqualEvenCount;
 
     // TULIS KODE DI SINI:
+    int oddCount = numbers.where((n) => n % 2 != 0).length;
+    int evenCount = numbers.where((n) => n % 2 == 0).length;
+    oddCountEqualEvenCount = oddCount == evenCount;
 
     return oddCountEqualEvenCount; // ← JANGAN UBAH BARIS INI!
   }
@@ -460,6 +532,7 @@ class Efd1500Exercises {
     bool? largestIsFive;
 
     // TULIS KODE DI SINI:
+    largestIsFive = numbers.reduce((a, b) => a > b ? a : b) == 5;
 
     return largestIsFive; // ← JANGAN UBAH BARIS INI!
   }
@@ -477,6 +550,7 @@ class Efd1500Exercises {
     bool? smallestIsOne;
 
     // TULIS KODE DI SINI:
+    smallestIsOne = numbers.reduce((a, b) => a < b ? a : b) == 1;
 
     return smallestIsOne; // ← JANGAN UBAH BARIS INI!
   }
@@ -494,6 +568,7 @@ class Efd1500Exercises {
     bool? countIsFive;
 
     // TULIS KODE DI SINI:
+    countIsFive = numbers.length == 5;
 
     return countIsFive; // ← JANGAN UBAH BARIS INI!
   }
@@ -511,6 +586,7 @@ class Efd1500Exercises {
     bool? hasDuplicate;
 
     // TULIS KODE DI SINI:
+    hasDuplicate = numbers.length != numbers.toSet().length;
 
     return hasDuplicate; // ← JANGAN UBAH BARIS INI!
   }
@@ -528,6 +604,13 @@ class Efd1500Exercises {
     String? result;
 
     // TULIS KODE DI SINI:
+    if (number < 0) {
+      result = "Negatif";
+    } else if (number > 0) {
+      result = "Positif";
+    } else {
+      result = "Nol";
+    }
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -545,6 +628,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = num1 > 0 && num2 > 5;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -562,6 +646,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = num1 > 0 || num2 > 15;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -579,6 +664,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = num1 > 0 || num2 < 5;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -596,6 +682,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = num1 > 0 && num2 < 5;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
@@ -613,6 +700,7 @@ class Efd1500Exercises {
     bool? result;
 
     // TULIS KODE DI SINI:
+    result = num1 < 0 || num2 > 5;
 
     return result; // ← JANGAN UBAH BARIS INI!
   }
